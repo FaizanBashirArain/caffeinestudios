@@ -1,0 +1,107 @@
+.contact-page {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.contact-main {
+  flex: 1;
+  padding-block: clamp(1.15rem, 3.4vw, 3rem) clamp(2rem, 5vw, 4rem);
+}
+
+.contact-panel {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.12fr);
+  overflow: hidden;
+  border: 1px solid var(--line);
+  border-radius: 18px;
+  background: var(--surface);
+}
+
+.contact-intro {
+  display: flex;
+  flex-direction: column;
+  background: var(--panel);
+}
+
+.contact-copy { padding: clamp(1.4rem, 3.5vw, 3rem); }
+
+.contact-copy h1 {
+  margin-bottom: .8rem;
+  font-size: clamp(2.8rem, 5.6vw, 4.8rem);
+  line-height: 1;
+  letter-spacing: -.055em;
+}
+
+.contact-copy h2 {
+  color: var(--accent);
+  font-size: clamp(1.25rem, 2.1vw, 1.7rem);
+  line-height: 1.15;
+  letter-spacing: -.035em;
+}
+
+.contact-copy p {
+  max-width: 42ch;
+  margin-top: .7rem;
+  color: var(--muted);
+}
+
+.contact-copy .button { margin-top: 1.3rem; }
+
+.contact-cover {
+  width: 100%;
+  height: auto;
+  margin-top: auto;
+  border-top: 1px solid var(--line);
+}
+
+.contact-methods {
+  align-self: center;
+  min-width: 0;
+  padding: clamp(1.4rem, 3.5vw, 3rem);
+}
+
+.contact-methods > h2 {
+  margin-bottom: 1rem;
+  font-size: clamp(1.8rem, 3vw, 2.6rem);
+  line-height: 1.1;
+  letter-spacing: -.045em;
+}
+
+.contact-method-list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.contact-method-list li {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: .65rem 1rem;
+  padding-block: clamp(.85rem, 1.6vw, 1.3rem);
+  border-top: 1px solid var(--line);
+}
+
+.contact-method-list h3 { margin-bottom: .2rem; font-size: 1rem; }
+.contact-method-list li > div { min-width: 0; }
+.contact-method-list a, .contact-value {
+  color: var(--accent);
+  font-size: .98rem;
+  font-weight: 700;
+  text-underline-offset: .23em;
+  overflow-wrap: anywhere;
+}
+.contact-method-list a:hover { color: #ffbc62; }
+.contact-method-list p { margin-top: .25rem; color: var(--muted); font-size: .87rem; }
+.contact-method-list button { min-height: 40px; padding: .4rem .65rem; font-size: .82rem; cursor: pointer; }
+.contact-value { color: var(--ink); }
+.contact-page .site-footer { padding-bottom: 1.3rem; }
+.contact-page .toast { bottom: max(1rem, env(safe-area-inset-bottom)); }
+
+@media (max-width: 780px) {
+  .contact-panel { grid-template-columns: 1fr; }
+  .contact-cover { display: none; }
+  .contact-methods { border-top: 1px solid var(--line); }
+}
