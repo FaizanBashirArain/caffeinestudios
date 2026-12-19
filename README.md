@@ -13,6 +13,10 @@ Static portfolio website for Faizan Bashir and Caffeine Studios, focused on prof
 ## Structure
 
 - `index.html` — main portfolio
+- `studio.html` — development services and hiring
+- `contact.html` — direct contact and collaboration
+- `home.css` — shared theme and navigation
+- `contact.css` — responsive contact page layout
 - `styles.css` — shared responsive visual system
 - `script.js` — navigation, scroll reveals, video dialog, and contact interactions
 - `assets/products/` — product screenshots and gameplay videos
